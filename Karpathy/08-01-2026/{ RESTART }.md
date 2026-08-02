@@ -69,6 +69,7 @@ Also known as *rounding* or *model smoothing*
 Now no bigram will result in what should be the los or log-likelihood to be *Inf.*
 
 ## 90 Minutes over -- 7:11 PM
+**1:03:01 of Ep. 1 Makemore**
 found out I do better around one hour instead of 90 minutes. After an hour, I'm suddenly hungry..
 
 **HIGHLIGHTS**
